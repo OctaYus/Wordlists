@@ -90819,3 +90819,4 @@ servudaemon.ini
 redoc
 openapi.json
 release.zip
+/_profiler/phpinfo
